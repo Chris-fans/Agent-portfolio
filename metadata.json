@@ -1,0 +1,6 @@
+{
+  "name": "Rivan AI Agent Portfolio",
+  "description": "An interactive digital-twin portfolio powered by Gemini AI, showcasing 10 years of product design excellence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
